@@ -1,0 +1,86 @@
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+.portfolio-card {
+  margin-top: 140px;
+
+  min-height: 80vh;
+
+  border-radius: 40px;
+
+  background: rgba(255, 255, 255, 0.027);
+
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  padding: 50px;
+
+  color: rgb(0, 0, 0);
+}
+/* App.css — ilgili eklemeler */
+
+.profile-header {
+  text-align: center;
+  padding: 24px 0 16px;
+  min-height: 200px;          /* sabit yükseklik istersen */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-header h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+
+.profile-header p {
+  color: #7C3AED;
+  font-size: 1rem;
+  margin: 4px 0 0;
+}
+
+/* Satırlar arası boşluk — mobilde daha fazla */
+.section-row {
+  margin-bottom: 16px;
+  row-gap: 12px; /* yan yana kartlar alt alta geçince aralarına boşluk */
+}
+
+/* Taşan text düzeltmesi */
+.inner-card {
+  min-height: 280px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.13);
+  
+  /* Taşmayı önle */
+  word-break: break-word;
+  overflow-wrap: break-word;
+  overflow: hidden;
+}
+
+/* Mobil düzenlemeler */
+@media (max-width: 768px) {
+  .portfolio-card {
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 100px;
+  }
+
+  .section-row {
+    margin-bottom: 12px;
+    row-gap: 12px; /* alt alta geçen kartlar arasındaki boşluk */
+  }
+
+  .inner-card {
+    min-height: unset; /* mobilde sabit yükseklik kaldır, içeriğe göre uzasın */
+    margin-bottom: 0;
+  }
+}

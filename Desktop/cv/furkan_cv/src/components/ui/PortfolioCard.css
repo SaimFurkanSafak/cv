@@ -1,0 +1,101 @@
+.portfolio-card {
+  margin-top: 140px;
+  min-height: 80vh;
+
+  border-radius: 40px;
+
+  background: rgba(255, 255, 255, 0.068);
+
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  border:1px solid rgba(255,255,255,.15);
+
+  padding:50px;
+}
+.portfolio-card {
+  margin-top: 140px;
+  min-height: 80vh;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.068);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 50px;
+}
+
+/* ── Profil başlığı ── */
+.profile-header {
+  text-align: center;
+  padding: 24px 0 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Row arası boşluk ── */
+.section-row {
+  margin-bottom: 20px;
+}
+
+/* ── Liquid glass inner kart ── */
+.inner-card {
+  min-height: 220px;
+  padding: 36px 28px;
+  border-radius: 20px;
+
+  /* Liquid glass katmanı */
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  /* İçerik ortalama */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  /* Hafif parıltı — üst kenar */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    0 8px 32px rgba(0, 0, 0, 0.25);
+
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inner-card:hover {
+  background: rgba(255, 255, 255, 0.10);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 12px 40px rgba(124, 58, 237, 0.2);
+}
+
+.inner-card h4 {
+  color: #e2d9f3;
+  font-size: 2rem;        /* büyük başlık */
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.inner-card p {
+  color: #c4b5fd;
+  font-size: 1.1rem;
+  margin: 4px 0;
+}
+
+.inner-card span {
+  color: rgba(196, 181, 253, 0.55);
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+/* ── Boş sağ grid — görünmez tutucu ── */
+.inner-card-empty {
+  min-height: 220px;
+  border-radius: 20px;
+  background: transparent;
+}
