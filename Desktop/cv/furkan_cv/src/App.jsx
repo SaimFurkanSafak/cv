@@ -149,7 +149,6 @@ All projects can be found on my GitHub: github.com/SaimFurkanSafak</p>
     textDecoration: "none",
   }}
 >
-  +90 537 858 3866
 </a>
     </div>
   </Col>

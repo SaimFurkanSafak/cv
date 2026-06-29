@@ -30,14 +30,7 @@ function CardNav() {
               LinkedIn
             </a>
 
-            <a href="https://wa.me/905378583866"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="nav-item-link"
-            > 
-            WhatsApp
-</a>
-
+          
           </nav>
         </div>
 
